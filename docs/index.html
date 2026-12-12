@@ -133,16 +133,18 @@
           <div class="relative flex flex-row items-center justify-evenly">
             <!-- ANCHOR nav web -->
             <div class="hidden flex-row items-center gap-2 font-semibold sm:flex">
+              <!--
               <a
                 href="#cfp"
                 class="text-sm text-slate-800 underline-offset-2 hover:text-slate-100 hover:underline md:text-base"
                 >CFP</a
               >
-              <!-- <a
+              -->
+              <a
                 href="#schedule"
                 class="text-sm text-slate-800 underline-offset-2 hover:text-slate-100 hover:underline md:text-base"
                 >Schedule</a
-              > -->
+              >
               <!-- <a
                 href="#speakers"
                 class="text-sm text-slate-800 underline-offset-2 hover:text-slate-100 hover:underline md:text-base"
@@ -252,16 +254,16 @@
         <!-- Mobile menu, show/hide based on menu state. -->
         <div class="hidden bg-slate-700 sm:hidden" id="mobile-menu">
           <div class="">
-            <a
+            <!-- <a
               href="#cfp"
               class="menu-link block px-3 py-2 text-base font-medium text-white hover:bg-slate-200 hover:text-slate-900"
               >CFP</a
-            >
-            <!-- <a
+            > -->
+            <a
               href="#schedule"
               class="menu-link block px-3 py-2 text-base font-medium text-white hover:bg-slate-200 hover:text-slate-900"
               >Schedule</a
-            > -->
+            >
             <!-- <a
               href="#speakers"
               class="menu-link block px-3 py-2 text-base font-medium text-white hover:bg-slate-200 hover:text-slate-900"
@@ -452,6 +454,12 @@
           </p>
         </div>
         -->
+        <!-- ANCHOR schedule & speakers in one link -->
+        <div id="schedule" class="container mx-auto px-4 py-16 sm:w-4/5">
+          <h2 class="mb-4 text-4xl font-bold">Schedule & Speakers</h2>
+          <p>The full list of sessions and all speakers is available on Sessionize</p>
+          <p><a href="https://bsides-rdu-2026.sessionize.com/" class="font-bold text-blue-600">Full Schedule &amp; All Speakers</a></p>
+        </div>
         <!-- ANCHOR schedule -->
         <!-- <div id="schedule" class="container mx-auto px-4 py-16 sm:w-4/5">
           <h2 class="mb-4 text-4xl font-bold">Schedule</h2>
@@ -463,22 +471,23 @@
           <script type="application/javascript" src="https://sessionize.com/api/v2/iwf32i1p/view/SpeakerWall"></script>
         </div> -->
         <!-- SECTION cfp -->
+        <!--
         <div
           id="cfp"
           class="container mx-auto flex flex-col items-center gap-6 px-4 pb-16 sm:w-4/5 sm:flex-row sm:items-start sm:gap-10"
         >
           <div class="flex-1">
             <h2 class="mb-4 text-4xl font-bold">Call For Papers</h2>
-            <!-- ANCHOR sessionize CFP link -->
+            < ! -- ANCHOR sessionize CFP link -- >
             <p>
               The call for papers is open!
               <a href="https://sessionize.com/bsides-rdu-2026" class="font-bold text-blue-600">Submit your talk now</a>!
             </p>
-            <!-- <p>The call for papers is now closed. Look for our schedule coming up soon!</p> -->
-            <!-- <p>
+            < ! -- <p>The call for papers is now closed. Look for our schedule coming up soon!</p> -- >
+            < ! -- <p>
                 The call for papers is now closed.
                 <a href="#schedule" class="font-bold text-blue-600">View the speaker schedule below!</a>
-              </p> -->
+              </p> -- >
           </div>
           <a href="https://sessionize.com/bsides-rdu-2026" class="shrink-0">
             <img
@@ -488,6 +497,7 @@
             />
           </a>
         </div>
+        -->
         <!-- !SECTION -->
         <!-- SECTION sponsors -->
         <div id="sponsors" class="container mx-auto px-4 pb-16 sm:w-4/5">
